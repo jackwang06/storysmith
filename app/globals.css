@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 246 241 233;
+  --surface: 255 251 245;
+  --surface-strong: 255 255 255;
+  --ink: 28 36 39;
+  --muted: 103 114 118;
+  --line: 216 220 213;
+  --accent: 17 126 121;
+  --accent-strong: 9 87 84;
+  --accent-soft: 218 239 236;
+  --warm: 190 145 86;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: rgb(var(--ink));
+  font-family: var(--font-ui), sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(17, 126, 121, 0.14), transparent 32%),
+    radial-gradient(circle at top right, rgba(190, 145, 86, 0.16), transparent 24%),
+    linear-gradient(180deg, rgba(255, 253, 248, 1) 0%, rgba(246, 241, 233, 1) 100%);
+}
+
+::selection {
+  background: rgba(17, 126, 121, 0.18);
+}
+
+@layer components {
+  .panel-surface {
+    @apply rounded-[28px] border border-white/60 bg-[rgba(255,251,245,0.82)] shadow-[0_24px_80px_rgba(34,42,45,0.08)] backdrop-blur;
+  }
+
+  .field-label {
+    @apply mb-2 block text-xs font-semibold uppercase tracking-[0.18em] text-[rgb(var(--muted))];
+  }
+
+  .field-input {
+    @apply w-full rounded-2xl border border-[rgb(var(--line))] bg-[rgba(255,255,255,0.88)] px-4 py-3 text-sm text-[rgb(var(--ink))] outline-none transition focus:border-[rgb(var(--accent))] focus:ring-2 focus:ring-[rgba(17,126,121,0.16)];
+  }
+
+  .story-prose {
+    font-family: var(--font-story), serif;
+  }
+}
