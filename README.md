@@ -91,4 +91,4 @@ StorySmith 的质量提升，核心来自于把“一次性生成”改造成“
 
 ## 结语
 
-StorySmith 的重点不只是“能生成一篇故事”，而是通过 Harness Engineering 将故事生成组织为一个更可控、更稳定、更适合作为工具交付的系统过程。项目的价值不在于单次生成是否偶然写得精彩，而在于通过上下文管理和反馈闭环，持续提升生成质量与系统可靠性，目前Story Smith已经可以通过https://storysmith.vercel.app/进行访问了（一定要科学上网哦）
+StorySmith 的重点不只是“能生成一篇故事”，而是通过 Harness Engineering 将故事生成组织为一个更可控、更稳定、更适合作为工具交付的系统过程。项目的价值不在于单次生成是否偶然写得精彩，而在于通过上下文管理和反馈闭环，持续提升生成质量与系统可靠性，目前Story Smith已经可以通过  https://storysmith.vercel.app/  进行访问了（一定要科学上网哦）
